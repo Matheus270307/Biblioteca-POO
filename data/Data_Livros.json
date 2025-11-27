@@ -1,0 +1,23 @@
+[
+  {
+    "titulo": "Jurassic Park",
+    "autor": "Michael Crichton",
+    "Livro_Id": " 85-332-0148-6",
+    "anoPublicacao": 1990,
+    "disponivel": true
+  },
+  {
+    "titulo": "Acotar",
+    "autor": " Sarah J. Maas",
+    "Livro_Id": "123",
+    "anoPublicacao": 2015,
+    "disponivel": true
+  },
+  {
+    "titulo": "Livro Teste",
+    "autor": "Autor Teste",
+    "Livro_Id": "Id Teste",
+    "anoPublicacao": 2000,
+    "disponivel": true
+  }
+]
